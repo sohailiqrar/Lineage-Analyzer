@@ -1,0 +1,5 @@
+{
+  "name": "Copy Snowflake SQL Lineage Analyzer",
+  "description": "An AI-powered tool to analyze Snowflake SQL scripts and extract column-level lineage from source to target, specifically designed for 'kill and fill' patterns.",
+  "requestFramePermissions": []
+}
